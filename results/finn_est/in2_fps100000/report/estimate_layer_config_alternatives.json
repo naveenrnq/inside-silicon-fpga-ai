@@ -1,0 +1,214 @@
+{
+  "Thresholding_rtl_0": [
+    {
+      "BRAM_18K": 6,
+      "BRAM_efficiency": 0.6805555555555556,
+      "LUT": 32,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    }
+  ],
+  "MVAU_hls_0": [
+    {
+      "BRAM_18K": 7,
+      "BRAM_efficiency": 0.7777777777777778,
+      "LUT": 806,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 56
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 2374,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 56
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 806,
+      "URAM": 2,
+      "URAM_efficiency": 0.1701388888888889,
+      "DSP": 56
+    },
+    {
+      "BRAM_18K": 7,
+      "BRAM_efficiency": 0.7777777777777778,
+      "LUT": 1052,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 2620,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 1052,
+      "URAM": 2,
+      "URAM_efficiency": 0.1701388888888889,
+      "DSP": 0
+    }
+  ],
+  "MVAU_hls_1": [
+    {
+      "BRAM_18K": 1,
+      "BRAM_efficiency": 0.4444444444444444,
+      "LUT": 373,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 8
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 501,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 8
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 373,
+      "URAM": 1,
+      "URAM_efficiency": 0.027777777777777776,
+      "DSP": 8
+    },
+    {
+      "BRAM_18K": 1,
+      "BRAM_efficiency": 0.4444444444444444,
+      "LUT": 408,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 536,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 408,
+      "URAM": 1,
+      "URAM_efficiency": 0.027777777777777776,
+      "DSP": 0
+    }
+  ],
+  "MVAU_hls_2": [
+    {
+      "BRAM_18K": 1,
+      "BRAM_efficiency": 0.06944444444444445,
+      "LUT": 312,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 1
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 332,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 1
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 312,
+      "URAM": 1,
+      "URAM_efficiency": 0.004340277777777778,
+      "DSP": 1
+    },
+    {
+      "BRAM_18K": 1,
+      "BRAM_efficiency": 0.06944444444444445,
+      "LUT": 316,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 336,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 316,
+      "URAM": 1,
+      "URAM_efficiency": 0.004340277777777778,
+      "DSP": 0
+    }
+  ],
+  "ElementwiseMul_hls_0": [
+    {
+      "BRAM_18K": 1,
+      "BRAM_efficiency": 0.001736111111111111,
+      "LUT": 0,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 32,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 0,
+      "URAM": 1,
+      "URAM_efficiency": 0.00010850694444444444,
+      "DSP": 0
+    }
+  ],
+  "ElementwiseAdd_hls_0": [
+    {
+      "BRAM_18K": 1,
+      "BRAM_efficiency": 0.017361111111111112,
+      "LUT": 0,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 32,
+      "URAM": 0,
+      "URAM_efficiency": 1,
+      "DSP": 0
+    },
+    {
+      "BRAM_18K": 0,
+      "BRAM_efficiency": 1,
+      "LUT": 0,
+      "URAM": 1,
+      "URAM_efficiency": 0.0010850694444444445,
+      "DSP": 0
+    }
+  ]
+}

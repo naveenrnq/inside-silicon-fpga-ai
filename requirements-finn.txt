@@ -1,0 +1,21 @@
+# Separate environment for FINN (episodes 12 and 14), Linux or WSL2.
+# Install FINN itself without its own pins, then these:
+#   pip install --no-deps git+https://github.com/Xilinx/finn.git@893210c3918371cde59fdb58731393e77e5b6042
+qonnx @ git+https://github.com/fastmachinelearning/qonnx.git@4c1f9b4452bb90e743f3bd7e182603fa5096af06
+onnx
+onnxruntime
+onnxoptimizer
+onnxscript
+torch
+torchvision
+brevitas==0.13.4
+pytest
+importlib_resources
+bitstring
+clize
+sigtools
+toposort
+dataclasses-json
+pandas
+numpy
+matplotlib

@@ -1,0 +1,12 @@
+# Main environment: episodes 7 to 11 and 16 (CPU only, no FPGA tools)
+torch>=2.4
+brevitas==0.13.4
+qonnx==1.0.0
+hls4ml==1.4.0
+onnx
+onnxruntime
+onnxoptimizer
+onnxscript
+scikit-learn
+matplotlib
+numpy

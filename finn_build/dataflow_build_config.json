@@ -1,0 +1,9 @@
+{
+  "output_dir": "output_kv260",
+  "synth_clk_period_ns": 10.0,
+  "board": "KV260_SOM",
+  "shell_flow_type": "vivado_zynq",
+  "target_fps": 1000000,
+  "mvau_wwidth_max": 80,
+  "generate_outputs": ["bitfile", "pynq_driver", "deployment_package"]
+}

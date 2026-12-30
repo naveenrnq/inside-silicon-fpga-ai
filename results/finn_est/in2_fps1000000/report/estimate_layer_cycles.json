@@ -1,0 +1,8 @@
+{
+  "Thresholding_rtl_0": 98,
+  "MVAU_hls_0": 56,
+  "MVAU_hls_1": 64,
+  "MVAU_hls_2": 80,
+  "ElementwiseMul_hls_0": 10,
+  "ElementwiseAdd_hls_0": 10
+}

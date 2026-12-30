@@ -1,0 +1,110 @@
+{
+ "nodes_raw": [
+  "Quant",
+  "Quant",
+  "Gemm",
+  "Relu",
+  "Quant",
+  "Quant",
+  "Gemm",
+  "Relu",
+  "Quant",
+  "Quant",
+  "Gemm"
+ ],
+ "nodes_clean": [
+  "Quant",
+  "Quant",
+  "Quant",
+  "Quant",
+  "Gemm",
+  "Relu",
+  "Quant",
+  "Gemm",
+  "Relu",
+  "Quant",
+  "Gemm"
+ ],
+ "quants": [
+  {
+   "name": "Quant_0",
+   "scale_shape": [],
+   "scale_first": 0.007885747589170933,
+   "zeropt": 0.0,
+   "bitwidth": 8.0,
+   "signed": 1,
+   "narrow": 0,
+   "on_weights": false,
+   "w_shape": null
+  },
+  {
+   "name": "Quant_1",
+   "scale_shape": [],
+   "scale_first": 0.248530313372612,
+   "zeropt": 0.0,
+   "bitwidth": 2.0,
+   "signed": 1,
+   "narrow": 1,
+   "on_weights": true,
+   "w_shape": [
+    64,
+    784
+   ]
+  },
+  {
+   "name": "Quant_2",
+   "scale_shape": [],
+   "scale_first": 0.27228689193725586,
+   "zeropt": 0.0,
+   "bitwidth": 2.0,
+   "signed": 1,
+   "narrow": 1,
+   "on_weights": true,
+   "w_shape": [
+    64,
+    64
+   ]
+  },
+  {
+   "name": "Quant_3",
+   "scale_shape": [],
+   "scale_first": 0.21278521418571472,
+   "zeropt": 0.0,
+   "bitwidth": 2.0,
+   "signed": 1,
+   "narrow": 1,
+   "on_weights": true,
+   "w_shape": [
+    10,
+    64
+   ]
+  },
+  {
+   "name": "Quant_4",
+   "scale_shape": [],
+   "scale_first": 1.063902497291565,
+   "zeropt": 0.0,
+   "bitwidth": 2.0,
+   "signed": 0,
+   "narrow": 0,
+   "on_weights": false,
+   "w_shape": null
+  },
+  {
+   "name": "Quant_5",
+   "scale_shape": [],
+   "scale_first": 1.732311725616455,
+   "zeropt": 0.0,
+   "bitwidth": 2.0,
+   "signed": 0,
+   "narrow": 0,
+   "on_weights": false,
+   "w_shape": null
+  }
+ ],
+ "size_bytes_qonnx": 251824,
+ "onnx_vs_torch_agree_of_200": 200,
+ "onnx_correct_of_200": 193,
+ "input": "global_in",
+ "output": "global_out"
+}

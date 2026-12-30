@@ -1,0 +1,173 @@
+{
+ "log": {
+  "finn_onnx": [
+   "MultiThreshold",
+   "Add",
+   "Mul",
+   "MatMul",
+   "Mul",
+   "Add",
+   "MultiThreshold",
+   "Mul",
+   "MatMul",
+   "Mul",
+   "Add",
+   "MultiThreshold",
+   "Mul",
+   "MatMul",
+   "Mul",
+   "Add"
+  ],
+  "streamlined": [
+   "MultiThreshold",
+   "MatMul",
+   "MultiThreshold",
+   "MatMul",
+   "MultiThreshold",
+   "MatMul",
+   "Mul",
+   "Add"
+  ],
+  "hw_layers": [
+   "Thresholding",
+   "MVAU",
+   "MVAU",
+   "MVAU",
+   "Mul",
+   "Add"
+  ]
+ },
+ "mvau": [
+  {
+   "name": "MVAU_0",
+   "MW": 784,
+   "MH": 64,
+   "wdt": "INT2",
+   "idt": "INT8",
+   "odt": "UINT2",
+   "noActivation": 0
+  },
+  {
+   "name": "MVAU_1",
+   "MW": 64,
+   "MH": 64,
+   "wdt": "INT2",
+   "idt": "UINT2",
+   "odt": "UINT2",
+   "noActivation": 0
+  },
+  {
+   "name": "MVAU_2",
+   "MW": 64,
+   "MH": 10,
+   "wdt": "INT2",
+   "idt": "UINT2",
+   "odt": "INT32",
+   "noActivation": 1
+  }
+ ],
+ "acc_streamlined_300": 0.96,
+ "hw_vs_streamlined_agree": 300,
+ "fold": [
+  {
+   "name": "fully folded",
+   "pe_simd": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cycles": [
+    50176,
+    4096,
+    640
+   ],
+   "bottleneck": 50176,
+   "mac_lanes": 3,
+   "fps_at_100MHz": 1992.984693877551
+  },
+  {
+   "name": "only layer 1 sped up",
+   "pe_simd": [
+    [
+     16,
+     49
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cycles": [
+    64,
+    4096,
+    640
+   ],
+   "bottleneck": 4096,
+   "mac_lanes": 786,
+   "fps_at_100MHz": 24414.0625
+  },
+  {
+   "name": "balanced at 64 cycles",
+   "pe_simd": [
+    [
+     16,
+     49
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "cycles": [
+    64,
+    64,
+    64
+   ],
+   "bottleneck": 64,
+   "mac_lanes": 858,
+   "fps_at_100MHz": 1562500.0
+  },
+  {
+   "name": "balanced at 16 cycles",
+   "pe_simd": [
+    [
+     32,
+     98
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     10,
+     4
+    ]
+   ],
+   "cycles": [
+    16,
+    16,
+    16
+   ],
+   "bottleneck": 16,
+   "mac_lanes": 3432,
+   "fps_at_100MHz": 6250000.0
+  }
+ ]
+}

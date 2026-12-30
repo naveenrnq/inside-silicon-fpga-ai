@@ -1,0 +1,116 @@
+{
+ "float_acc_2000": 0.959,
+ "rows": [
+  {
+   "precision": "ap_fixed<16,6>",
+   "acc": 0.958,
+   "compile_s": 5.701113224029541
+  },
+  {
+   "precision": "ap_fixed<12,5>",
+   "acc": 0.941,
+   "compile_s": 4.138248682022095
+  },
+  {
+   "precision": "ap_fixed<10,4>",
+   "acc": 0.714,
+   "compile_s": 4.17842173576355
+  },
+  {
+   "precision": "ap_fixed<10,4,AP_RND,AP_SAT>",
+   "acc": 0.9595,
+   "compile_s": 4.264403343200684
+  },
+  {
+   "precision": "ap_fixed<8,3>",
+   "acc": 0.1585,
+   "compile_s": 3.9577858448028564
+  },
+  {
+   "precision": "ap_fixed<8,3,AP_RND,AP_SAT>",
+   "acc": 0.945,
+   "compile_s": 4.348224878311157
+  }
+ ],
+ "files": [
+  "build_opt.tcl",
+  "build_prj.tcl",
+  "firmware/ap_types/ap_common.h",
+  "firmware/ap_types/ap_decl.h",
+  "firmware/ap_types/ap_fixed.h",
+  "firmware/ap_types/ap_fixed_base.h",
+  "firmware/ap_types/ap_fixed_ref.h",
+  "firmware/ap_types/ap_fixed_special.h",
+  "firmware/ap_types/ap_float.h",
+  "firmware/ap_types/ap_int.h",
+  "firmware/ap_types/ap_int_base.h",
+  "firmware/ap_types/ap_int_ref.h",
+  "firmware/ap_types/ap_int_special.h",
+  "firmware/ap_types/ap_shift_reg.h",
+  "firmware/ap_types/etc/ap_private.h",
+  "firmware/ap_types/hls_math.h",
+  "firmware/ap_types/hls_stream.h",
+  "firmware/ap_types/utils/x_hls_utils.h",
+  "firmware/defines.h",
+  "firmware/myproject.cpp",
+  "firmware/myproject.h",
+  "firmware/nnet_utils/nnet_activation.h",
+  "firmware/nnet_utils/nnet_activation_stream.h",
+  "firmware/nnet_utils/nnet_batchnorm.h",
+  "firmware/nnet_utils/nnet_batchnorm_stream.h",
+  "firmware/nnet_utils/nnet_code_gen.h",
+  "firmware/nnet_utils/nnet_common.h",
+  "firmware/nnet_utils/nnet_conv1d.h",
+  "firmware/nnet_utils/nnet_conv1d_latency.h",
+  "firmware/nnet_utils/nnet_conv1d_resource.h",
+  "firmware/nnet_utils/nnet_conv1d_stream.h",
+  "firmware/nnet_utils/nnet_conv2d.h",
+  "firmware/nnet_utils/nnet_conv2d_latency.h",
+  "firmware/nnet_utils/nnet_conv2d_resource.h",
+  "firmware/nnet_utils/nnet_conv2d_stream.h",
+  "firmware/nnet_utils/nnet_conv_stream.h",
+  "firmware/nnet_utils/nnet_conv_transpose.h",
+  "firmware/nnet_utils/nnet_conv_transpose_stream.h",
+  "firmware/nnet_utils/nnet_cropping.h",
+  "firmware/nnet_utils/nnet_cropping_stream.h"
+ ],
+ "top_cpp_head": "#include <iostream>\n\n#include \"myproject.h\"\n#include \"parameters.h\"\n\n\nvoid myproject(\n    input_t input_1[784],\n    result_t layer6_out[10]\n) {\n\n    // hls-fpga-machine-learning insert IO\n    #pragma HLS ARRAY_RESHAPE variable=input_1 complete dim=0\n    #pragma HLS ARRAY_PARTITION variable=layer6_out complete dim=0\n    #pragma HLS INTERFACE ap_vld port=input_1,layer6_out \n    #pragma HLS PIPELINE\n\n    // hls-fpga-machine-learning insert load weights\n#ifndef __SYNTHESIS__\n    static bool loaded_weights = false;\n    if (!loaded_weights) {\n        nnet::load_weights_from_txt<model_default_t, 50176>(w2, \"w2.txt\");\n        nnet::load_weights_from_txt<model_default_t, 64>(b2, \"b2.txt\");\n        nnet::load_weights_from_txt<model_default_t, 4096>(w4, \"w4.txt\");\n        nnet::load_weights_from_txt<model_default_t, 64>(b4, \"b4.txt\");\n        nnet::load_weights_from_txt<model_default_t, 640>(w6, \"w6.txt\");\n        nnet::load_weights_from_txt<model_default_t, 10>(b6, \"b6.txt\");\n        loaded_weights = true;    }\n#endif\n    // ****************************************\n    // NETWORK INSTANTIATION\n    // ****************************************\n\n    // hls-fpga-machine-learning insert layers\n\n    layer2_t layer2_out[64];\n    #pragma HLS ARRAY_PARTITION variable=layer2_out complete dim=0\n\n    layer3_t layer3_out[64];\n    #pragma HLS ARRAY_PARTITION variable=layer3_out complete dim=0\n\n    layer4_t layer4_out[64];\n    #pragma HLS ARRAY_PARTITION variable=layer4_out complete dim=0\n\n    layer5_t layer5_out[64];\n    #pragma HLS ARRAY_PARTITION variable=layer5_out complete dim=0\n\n    nnet::dense<input_t, layer2_t, config2>(input_1, layer2_out, w2, b2); // _0\n\n    nnet::relu<layer2_t, layer3_t, relu_config3>(layer2_out, layer3_out); // _1\n\n    nnet::dense<layer3_t, layer4_t, config4>(layer3_out, layer4_out, w4, b4); // _2\n\n    nnet::relu<layer4_t, layer5_t, relu_config5>(layer4_out, layer5_out); // _3\n\n    nnet::dense<layer5_t, result_t, config6>(layer5_out, layer6_out, w6, b6); // _4\n\n}\n\n",
+ "reuse": [
+  {
+   "reuse": 1,
+   "multipliers": 54912,
+   "cycles_per_layer_approx": 1
+  },
+  {
+   "reuse": 2,
+   "multipliers": 27456,
+   "cycles_per_layer_approx": 2
+  },
+  {
+   "reuse": 4,
+   "multipliers": 13728,
+   "cycles_per_layer_approx": 4
+  },
+  {
+   "reuse": 8,
+   "multipliers": 6864,
+   "cycles_per_layer_approx": 8
+  },
+  {
+   "reuse": 16,
+   "multipliers": 3432,
+   "cycles_per_layer_approx": 16
+  },
+  {
+   "reuse": 32,
+   "multipliers": 1716,
+   "cycles_per_layer_approx": 32
+  },
+  {
+   "reuse": 64,
+   "multipliers": 858,
+   "cycles_per_layer_approx": 64
+  }
+ ],
+ "macs": 54912
+}
