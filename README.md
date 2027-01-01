@@ -84,6 +84,6 @@ Stuck on a step, or want a topic covered next? Post it in the comments under any
 
 ## Licence
 
-Our own code and guides: no licence has been chosen yet, so all rights are reserved for now. Third-party tools and material are listed in [CREDITS_AND_LICENSES.md](CREDITS_AND_LICENSES.md).
+Our own code and guides are released under the [Apache License 2.0](LICENSE). You can use, change and share them, including in your own projects, as long as you keep the licence and copyright notice. Third-party tools and material keep their own licences, listed in [CREDITS_AND_LICENSES.md](CREDITS_AND_LICENSES.md).
 
-© 2026 Inside Silicon.
+Copyright 2026 Naveen Pathak (Inside Silicon).
