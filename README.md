@@ -6,6 +6,12 @@ You will train a small neural network, shrink its numbers down to 2 bits, turn i
 
 **You do not need an FPGA board or any paid software for most of this.** Episodes 1 to 13 and the FINN estimates in episode 14 run on an ordinary computer. A board is only needed for the very last steps (episodes 15 and 16).
 
+## Watch the series
+
+All 16 episodes are in one YouTube playlist on Inside Silicon: [AI on FPGAs: Neural Networks on PYNQ and Zynq UltraScale+](https://www.youtube.com/playlist?list=PLEmAQ3K7IRwY)
+
+Each guide below goes with the episode of the same number, so you can watch an episode and then follow its guide.
+
 ## Start here
 
 If you have never used Python, Git or a terminal before, read these first, in order:
@@ -70,6 +76,11 @@ FINN (episodes 12 and 14) has its own environment: see [docs/12_finn.md](docs/12
 ## Versions we used (Dec 2026)
 
 Python 3.13, torch 2.16, brevitas 0.13.4, qonnx 1.0.0, hls4ml 1.4.0, onnx 1.24, onnxruntime 1.32, g++ 13. FINN from its main branch (commit 893210c) with qonnx at FINN's pinned commit 4c1f9b4. Newer versions usually work; if something breaks, install exactly these.
+
+
+## Questions and ideas for new videos
+
+Stuck on a step, or want a topic covered next? Post it in the comments under any episode on YouTube, or [open an issue](https://github.com/naveenrnq/inside-silicon-fpga-ai/issues) here. The most asked questions will become the next videos.
 
 ## Licence
 
